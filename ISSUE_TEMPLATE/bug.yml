@@ -1,0 +1,63 @@
+name: Bug report
+description: Report reproducible incorrect behavior
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, access tokens, personal data, or private participant data.
+        Report security vulnerabilities through the security policy instead.
+  - type: input
+    id: repository
+    attributes:
+      label: Affected repository or component
+      description: Repository, package, application, or operational area affected.
+      placeholder: LiveScene / renderer
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reliable reproduction.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include only relevant versions, browser or OS details, and configuration.
+      render: text
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or evidence
+      description: Redact secrets and personal data.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched for an existing issue.
+          required: true
+        - label: I removed secrets and private personal data from this report.
+          required: true

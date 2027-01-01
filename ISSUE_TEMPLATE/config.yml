@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Organization repositories
+    url: https://github.com/orgs/UtopikLive/repositories
+    about: Find the repository that owns the affected code or topic.
+  - name: Security policy
+    url: https://github.com/UtopikLive/.github/security/policy
+    about: Read how to report sensitive security concerns privately.

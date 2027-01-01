@@ -1,0 +1,65 @@
+name: Research or decision
+description: Record a question, investigation, or architecture decision
+title: "[Research]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for research, spikes, experiments, and decisions that need durable context.
+        Do not include secrets or private participant data.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Item type
+      options:
+        - Research question
+        - Architecture decision
+        - Experiment
+        - Trade-off review
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      placeholder: ThinkTanks, LiveScene, operations, or another affected area
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or decision
+      description: State the question to answer or the decision to make.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and evidence
+      description: Link relevant requirements, experiments, incidents, or documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options and trade-offs
+      description: Compare realistic alternatives, constraints, and consequences.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: Define the evidence or decision that closes the item.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched for related research and decisions.
+          required: true
+        - label: I removed secrets and private personal data from this item.
+          required: true
